@@ -89,7 +89,9 @@
 
       <p class="summary">
         <strong>In short:</strong> the game keeps your settings and game history on your device. It does not
-        collect, send or share any personal data. There are no accounts, no ads and no analytics.
+        collect, send or share any personal data. There are no accounts, no ads and no analytics. If you buy Dual
+        N-Back Plus, the purchase goes through Google Play or the App Store, and the game learns only whether you
+        own it.
       </p>
 
       <p>
@@ -107,7 +109,11 @@
         <li>
           <strong>Game history:</strong> for each game, when it was played (and on which day by your device's clock),
           its level, rounds and cues, how many answers were right or wrong, and the scores. The progress screen's
-          calendar of the days played is drawn from it.
+          calendar of the days played, its records and its statistics are drawn from it.
+        </li>
+        <li>
+          <strong>Dual N-Back Plus:</strong> whether you own it, and when the store last confirmed it, so that it
+          works offline (see "Purchases" below).
         </li>
       </ul>
       <p>That is all. The game does not ask for your name, email, location, contacts or any other personal information.</p>
@@ -132,12 +138,33 @@
         settings, or the game's notifications off in the device's settings, and none come.
       </p>
 
+      <h2>Purchases</h2>
+      <p>
+        Dual N-Back Plus, the long-term statistics on the progress screen, is an optional one-time purchase. It is
+        made through Google Play on Android or the App Store on iPhone, under their terms and privacy policies:
+        they handle the payment, your account and your payment details, and we never see them. The store tells the
+        game only whether Plus is owned, pending or not owned, and the price to show; the game keeps whether you own
+        it on your device and sends nothing back. Builds without a store, such as the web version, have Plus
+        unlocked and make no purchases.
+      </p>
+
+      <h2>Exporting your games</h2>
+      <p>
+        The progress screen can export your game history as a CSV file. The file is made on your device and goes
+        only where you choose: a folder on a computer, a download in the browser, or the app you pick in the
+        phone's share sheet.
+      </p>
+
       <h2>What is collected or shared</h2>
       <p>
-        Nothing. The game makes no network requests: it has no accounts, no ads, no analytics, no crash reporting
-        and no third-party SDKs. The Android app does not even request the permission to access the internet; it
-        asks only to post notifications (for the reminder, if you turn it on) and to schedule them again after the
-        phone restarts.
+        Nothing. The game makes no network requests of its own: it has no accounts, no ads, no analytics, no crash
+        reporting and no third-party SDKs besides the stores' own purchase libraries (Google Play Billing and
+        StoreKit), which talk to the store app on your device for a purchase. On Android, Google Play's billing
+        library brings with it the permissions to access the internet and to see the network's state: the library
+        uses them to send Google its own diagnostic logs about the purchase service, under Google's privacy policy;
+        the game's own code never uses them, and we receive nothing from those logs. Besides these, the Android app
+        asks only to post notifications (for the reminder, if you turn it on), to schedule them again after the
+        phone restarts, and, for Plus, Google Play's billing permission.
       </p>
 
       <h2>Web hosting</h2>
