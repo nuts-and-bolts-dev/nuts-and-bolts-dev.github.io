@@ -220,9 +220,6 @@
   .feature p {
     margin-top: 1.25rem;
   }
-  .feature .status {
-    font-weight: 600;
-  }
   .nback {
     background: #0e071c radial-gradient(ellipse at 75% 0%, #2c1556, #0e071c 65%);
     color: #ddd8f5;
@@ -264,6 +261,17 @@
   }
   .inkling .phones img {
     border-color: #6b4c9a40;
+  }
+  .inkling strong {
+    color: #2e2338;
+    font-weight: 600;
+  }
+  .inkling .button {
+    background: #6b4c9a;
+    color: #fff;
+  }
+  .inkling .button:hover {
+    background: #2e2338;
   }
   .inkling .link {
     color: #6b4c9a;
