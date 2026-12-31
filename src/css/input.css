@@ -202,26 +202,33 @@
   .work {
     padding-block: 6rem 7rem;
   }
-  .nback {
+  .feature {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     gap: 3rem;
     margin-top: 2.5rem;
     overflow: clip;
     border-radius: 0.75rem;
-    background: #0e071c radial-gradient(ellipse at 75% 0%, #2c1556, #0e071c 65%);
-    color: #ddd8f5;
   }
-  .nback-text {
+  .feature-text {
     align-self: center;
     padding: 4rem 0 4rem 3.5rem;
   }
-  .nback h3 {
-    color: #fff;
+  .feature h3 {
     font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem);
   }
-  .nback p {
+  .feature p {
     margin-top: 1.25rem;
+  }
+  .feature .status {
+    font-weight: 600;
+  }
+  .nback {
+    background: #0e071c radial-gradient(ellipse at 75% 0%, #2c1556, #0e071c 65%);
+    color: #ddd8f5;
+  }
+  .nback h3 {
+    color: #fff;
   }
   .nback strong {
     color: #fff;
@@ -239,6 +246,30 @@
   }
   .nback .link:hover {
     color: #fff;
+  }
+  .inkling {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    background: #faf6ea;
+    color: #493c55;
+  }
+  .inkling h3 {
+    color: #6b4c9a;
+  }
+  .inkling .feature-text {
+    order: 1;
+    padding: 4rem 3.5rem 4rem 0;
+  }
+  .inkling .phones {
+    padding: 3.5rem 0 0 2.5rem;
+  }
+  .inkling .phones img {
+    border-color: #6b4c9a40;
+  }
+  .inkling .link {
+    color: #6b4c9a;
+  }
+  .inkling .link:hover {
+    color: #2e2338;
   }
   .phones {
     display: grid;
@@ -435,19 +466,22 @@
     .work {
       padding-block: 4rem 5rem;
     }
-    .nback,
+    .feature,
     .algonaut,
     .tools,
     .about {
       grid-template-columns: minmax(0, 1fr);
     }
-    .nback {
+    .feature {
       gap: 0;
     }
-    .nback-text {
+    .feature-text,
+    .inkling .feature-text {
+      order: 0;
       padding: 2.5rem 1.5rem 0;
     }
-    .phones {
+    .phones,
+    .inkling .phones {
       gap: 0.6rem;
       padding: 2.5rem 1.5rem 0;
       margin-bottom: -1.5rem;
