@@ -246,35 +246,62 @@
   }
   .inkling {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    background: #faf6ea;
-    color: #493c55;
+    background: #f8d5cf;
+    color: #43354f;
   }
   .inkling h3 {
-    color: #6b4c9a;
+    color: #57398a;
   }
   .inkling .feature-text {
     order: 1;
     padding: 4rem 3.5rem 4rem 0;
   }
-  .inkling .phones {
-    padding: 3.5rem 0 0 2.5rem;
+  .deck {
+    position: relative;
+    min-height: 38rem;
   }
-  .inkling .phones img {
-    border-color: #6b4c9a40;
+  .deck img {
+    position: absolute;
+    box-shadow: 0 0.75rem 2rem #57398a38;
+  }
+  .deck .page {
+    top: 3.5rem;
+    right: 4%;
+    width: 41%;
+    border-radius: 0.9rem;
+  }
+  .deck .card {
+    width: 53%;
+    border-radius: 5.3% / 7.6%;
+  }
+  .deck .card:nth-child(2) {
+    top: 7%;
+    left: 6%;
+    rotate: -5deg;
+  }
+  .deck .card:nth-child(3) {
+    top: 36%;
+    left: 11%;
+    rotate: 4deg;
+  }
+  .deck .card:nth-child(4) {
+    top: 65%;
+    left: 5%;
+    rotate: -3deg;
   }
   .inkling strong {
     color: #2e2338;
     font-weight: 600;
   }
   .inkling .button {
-    background: #6b4c9a;
+    background: #57398a;
     color: #fff;
   }
   .inkling .button:hover {
     background: #2e2338;
   }
   .inkling .link {
-    color: #6b4c9a;
+    color: #57398a;
   }
   .inkling .link:hover {
     color: #2e2338;
@@ -488,8 +515,15 @@
       order: 0;
       padding: 2.5rem 1.5rem 0;
     }
-    .phones,
-    .inkling .phones {
+    .deck {
+      min-height: 0;
+      margin-top: 1rem;
+      aspect-ratio: 5 / 4;
+    }
+    .deck .page {
+      top: 8%;
+    }
+    .phones {
       gap: 0.6rem;
       padding: 2.5rem 1.5rem 0;
       margin-bottom: -1.5rem;
