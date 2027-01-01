@@ -1,6 +1,6 @@
 # nuts-and-bolts-dev.github.io
 
-The website of Nuts And Bolts, https://nutsandbolts.dev. It is plain HTML in
+The website of Nuts and Bolts, https://nutsandbolts.dev. It is plain HTML in
 `src/`, with its styles in `src/css/input.css`, built with Tailwind CSS.
 
 ```sh
