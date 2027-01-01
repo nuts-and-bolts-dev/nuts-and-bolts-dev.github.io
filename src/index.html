@@ -6,7 +6,7 @@
     <title>Nuts and Bolts: apps, games and developer tools in Rust</title>
     <meta
       name="description"
-      content="Nuts and Bolts is Manuel Mauro's software studio. It makes apps, games and developer tools in Rust, and maintains algonaut, the Rust SDK for Algorand."
+      content="Nuts and Bolts is Manuel Mauro's software studio. It makes apps, games and developer tools in Rust, for itself and for clients, and maintains algonaut, the Rust SDK for Algorand."
     />
     <link rel="canonical" href="https://nutsandbolts.dev/" />
     <meta name="theme-color" content="#dce1e3" />
@@ -46,7 +46,8 @@
         />
       </a>
       <nav aria-label="Main">
-        <a href="#work">Work</a>
+        <a href="#work">Games and apps</a>
+        <a href="#clients">For clients</a>
         <a href="#open-source">Open source</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -67,7 +68,7 @@
             </p>
             <div class="actions">
               <a class="button" href="#work">See the work</a>
-              <a class="link" href="mailto:hello@nutsandbolts.dev">hello@nutsandbolts.dev</a>
+              <a class="link" href="#clients">Work with us</a>
             </div>
           </div>
         </div>
@@ -99,7 +100,7 @@
                 href="mailto:hello@nutsandbolts.dev?subject=Testing%20Dual%20N-Back&amp;body=I%E2%80%99d%20like%20to%20help%20test%20Dual%20N-Back.%0A%0AMy%20Google%20account%3A%20"
                 >Help test it</a
               >
-              <a class="link" href="./nback/privacy.html">Privacy policy</a>
+              <a class="link" href="./nback/privacy.html" target="_blank" rel="noopener">Privacy policy</a>
             </div>
           </div>
           <div class="phones">
@@ -151,7 +152,7 @@
                 href="mailto:hello@nutsandbolts.dev?subject=Testing%20Inkling&amp;body=I%E2%80%99d%20like%20to%20help%20test%20Inkling.%0A%0AMy%20Google%20account%3A%20"
                 >Help test it</a
               >
-              <a class="link" href="./inkling/privacy.html">Privacy policy</a>
+              <a class="link" href="./inkling/privacy.html" target="_blank" rel="noopener">Privacy policy</a>
             </div>
           </div>
           <div class="deck">
@@ -232,7 +233,7 @@
 
         <div class="pair">
           <article class="crypt">
-            <a href="https://nutsandbolts.dev/bone-drummer-prototype/" tabindex="-1" aria-hidden="true">
+            <a href="https://nutsandbolts.dev/bone-drummer-prototype/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <img
                 src="./assets/images/work/bone-drummer-prototype.webp"
                 width="1600"
@@ -248,13 +249,13 @@
               in time. Every room is faster than the last.
             </p>
             <p class="links">
-              <a class="link" href="https://nutsandbolts.dev/bone-drummer-prototype/">Play it in your browser</a>
-              <a class="link" href="https://github.com/nuts-and-bolts-dev/bone-drummer-prototype">Source</a>
+              <a class="link" href="https://nutsandbolts.dev/bone-drummer-prototype/" target="_blank" rel="noopener">Play it in your browser</a>
+              <a class="link" href="https://github.com/nuts-and-bolts-dev/bone-drummer-prototype" target="_blank" rel="noopener">Source</a>
             </p>
           </article>
 
           <article class="holo">
-            <a href="https://nutsandbolts.dev/holo-cards/" tabindex="-1" aria-hidden="true">
+            <a href="https://nutsandbolts.dev/holo-cards/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <img
                 src="./assets/images/work/holo-cards.webp"
                 width="589"
@@ -270,10 +271,82 @@
               does on a real one.
             </p>
             <p class="links">
-              <a class="link" href="https://nutsandbolts.dev/holo-cards/">Tilt a card</a>
-              <a class="link" href="https://github.com/nuts-and-bolts-dev/holo-cards">Source</a>
+              <a class="link" href="https://nutsandbolts.dev/holo-cards/" target="_blank" rel="noopener">Tilt a card</a>
+              <a class="link" href="https://github.com/nuts-and-bolts-dev/holo-cards" target="_blank" rel="noopener">Source</a>
             </p>
           </article>
+        </div>
+      </section>
+
+      <section id="clients" class="clients" aria-labelledby="clients-title">
+        <div class="wrap">
+          <div class="intro">
+            <h2 id="clients-title">We build for clients, too</h2>
+            <p class="lead">
+              We take on contracts and projects in Rust, from the inside of a
+              blockchain to an app on a phone.
+            </p>
+          </div>
+
+          <div class="services">
+            <article>
+              <h3>Protocols</h3>
+              <p>
+                Blockchain nodes, runtimes and virtual machines, and the work
+                upstream that they depend on.
+              </p>
+            </article>
+            <article>
+              <h3>SDKs and tools</h3>
+              <p>
+                Libraries and command-line tools that other developers enjoy
+                using, with the tests and documentation they need.
+              </p>
+            </article>
+            <article>
+              <h3>Apps and games</h3>
+              <p>
+                One codebase for Android, iOS, desktop and the web, as in the
+                games above.
+              </p>
+            </article>
+          </div>
+
+          <div class="client">
+            <div>
+              <h3>Moonsong Labs</h3>
+              <p>Our client from May 2024 to September 2026.</p>
+            </div>
+            <div class="projects">
+              <article>
+                <h3>Moonbeam</h3>
+                <p>
+                  An Ethereum-compatible blockchain on Polkadot, which we
+                  helped maintain. We brought new Ethereum standards to it,
+                  such as EIP-7702, and took it through three major releases
+                  of the Polkadot SDK.
+                </p>
+                <p class="links">
+                  <a class="link" href="https://github.com/moonbeam-foundation/moonbeam/pulls?q=is%3Apr+is%3Amerged+author%3Amanuelmauro" target="_blank" rel="noopener">70 pull requests merged</a>
+                </p>
+              </article>
+              <article>
+                <h3>ZK Stack</h3>
+                <p>
+                  Matter Labs’ framework for ZKsync chains. We redesigned the
+                  commands of zkstack, the tool that creates and runs them,
+                  and extended its tests.
+                </p>
+                <p class="links">
+                  <a class="link" href="https://github.com/matter-labs/zksync-era/pulls?q=is%3Apr+is%3Amerged+author%3Amanuelmauro" target="_blank" rel="noopener">25 pull requests merged</a>
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="button" href="mailto:hello@nutsandbolts.dev?subject=A%20project%20in%20Rust">Tell us about your project</a>
+          </div>
         </div>
       </section>
 
@@ -294,9 +367,14 @@
                 acceptance suite as Algorand’s Python, Java, Go and JavaScript
                 SDKs. It has been downloaded more than 20,000 times.
               </p>
+              <p>
+                In 2026 it was awarded 128,000 ALGO, a grant for work already
+                done, by a
+                <a class="link" href="https://xgov.algorand.co/proposal/3685107518" target="_blank" rel="noopener">vote of Algorand’s governance</a>.
+              </p>
               <p class="links">
-                <a class="link" href="https://github.com/nuts-and-bolts-dev/algonaut">GitHub</a>
-                <a class="link" href="https://docs.rs/algonaut">Documentation</a>
+                <a class="link" href="https://github.com/nuts-and-bolts-dev/algonaut" target="_blank" rel="noopener">GitHub</a>
+                <a class="link" href="https://docs.rs/algonaut" target="_blank" rel="noopener">Documentation</a>
               </p>
             </div>
             <pre tabindex="0" aria-label="Example: calling a contract with algonaut"><code><i>// a typed client, generated from the contract’s spec</i>
@@ -317,7 +395,7 @@ let outcome = group.sign().await?
 
           <ul class="tools">
             <li>
-              <h3><a href="https://github.com/nuts-and-bolts-dev/ui-kits">ui-kits</a></h3>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/ui-kits" target="_blank" rel="noopener">ui-kits</a></h3>
               <p>
                 Interfaces for Bevy games, in neon, pastel, or black and white.
                 All share one core, for touch, mouse, keyboard and screen
@@ -326,7 +404,7 @@ let outcome = group.sign().await?
               <code>neon_ui, pastel_ui, mono_ui</code>
             </li>
             <li>
-              <h3><a href="https://github.com/nuts-and-bolts-dev/avm-rs">avm-rs</a></h3>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/avm-rs" target="_blank" rel="noopener">avm-rs</a></h3>
               <p>
                 The Algorand Virtual Machine in Rust. Assemble a smart
                 contract, run it, and step through its stack.
@@ -334,7 +412,7 @@ let outcome = group.sign().await?
               <code>cargo install avm-rs</code>
             </li>
             <li>
-              <h3><a href="https://github.com/nuts-and-bolts-dev/arkouda">arkouda</a></h3>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/arkouda" target="_blank" rel="noopener">arkouda</a></h3>
               <p>
                 Keeps a project’s decisions and requirements where coding
                 agents will check them before they change anything.
@@ -342,7 +420,7 @@ let outcome = group.sign().await?
               <code>cargo install arkouda</code>
             </li>
             <li>
-              <h3><a href="https://github.com/nuts-and-bolts-dev/skilo">skilo</a></h3>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/skilo" target="_blank" rel="noopener">skilo</a></h3>
               <p>
                 Creates, installs and checks Agent Skills from the command
                 line.
@@ -357,16 +435,15 @@ let outcome = group.sign().await?
         <h2 id="about-title">Who’s behind it</h2>
         <div>
           <p class="lead">
-            Manuel Mauro runs the studio, and has been publishing Rust since
-            2021.
+            Manuel Mauro runs the studio, and has been writing Rust since
+            2019.
           </p>
           <p>
-            Until September 2026, Manuel was also a maintainer of
-            <a href="https://github.com/moonbeam-foundation/moonbeam">Moonbeam</a>,
-            an Ethereum-compatible blockchain on Polkadot, with
-            <a href="https://github.com/moonbeam-foundation/moonbeam/pulls?q=is%3Apr+is%3Amerged+author%3Amanuelmauro">70 pull requests merged</a>.
-            They include support for new Ethereum standards, cross-chain
-            messaging and the tools used to test a runtime upgrade.
+            Before the studio, Manuel worked at Algorand Labs on a platform for
+            tokenized government securities, which the Bank of Italy
+            <a href="https://www.bancaditalia.it/media/notizia/fintech-milano-hub-call-for-proposals-2022-list-of-selected-projects/" target="_blank" rel="noopener">chose for its Milano Hub program</a>.
+            Manuel also has a PhD in Computer Science, on the theory of games
+            and markets.
           </p>
         </div>
       </section>
@@ -376,12 +453,12 @@ let outcome = group.sign().await?
       <div class="wrap">
         <h2>Say hello</h2>
         <p>
-          Write about a game, a bug, or something you’d like to build in Rust.
+          Write about a game, a bug, or something you’d like built in Rust.
         </p>
         <a class="email" href="mailto:hello@nutsandbolts.dev">hello@nutsandbolts.dev</a>
         <p class="links">
-          <a href="https://github.com/nuts-and-bolts-dev">GitHub</a>
-          <a href="https://www.linkedin.com/company/nuts-and-bolts-dev">LinkedIn</a>
+          <a href="https://github.com/nuts-and-bolts-dev" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/company/nuts-and-bolts-dev" target="_blank" rel="noopener">LinkedIn</a>
         </p>
       </div>
     </footer>

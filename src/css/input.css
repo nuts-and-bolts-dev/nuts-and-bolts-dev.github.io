@@ -364,6 +364,67 @@
     border-radius: 0.75rem;
   }
 
+  /* Work for clients */
+  .clients {
+    padding-block: 6rem;
+    background: var(--color-iron);
+    color: #cfd6d9;
+  }
+  .clients h2,
+  .clients h3 {
+    color: #fff;
+  }
+  .clients .intro {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: end;
+    gap: 2rem 4rem;
+  }
+  .clients .lead {
+    font-size: 1.625rem;
+    line-height: 1.3;
+  }
+  .services {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+    margin-top: 4rem;
+  }
+  .services p,
+  .client p {
+    margin-top: 0.75rem;
+  }
+  .client {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+    margin-top: 4.5rem;
+    padding-top: 3rem;
+    border-top: 2px solid #42494d;
+  }
+  .client .projects {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+  .clients .link {
+    color: var(--color-amber);
+  }
+  .clients .link:hover {
+    color: #fff;
+  }
+  .clients .button {
+    background: var(--color-amber);
+    color: var(--color-iron);
+  }
+  .clients .button:hover {
+    background: #fff;
+  }
+  .clients .actions {
+    margin-top: 4rem;
+  }
+
   /* Open source */
   .open {
     padding-block: 6rem;
@@ -504,8 +565,26 @@
     .feature,
     .algonaut,
     .tools,
-    .about {
+    .about,
+    .clients .intro,
+    .services,
+    .client {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .services {
+      gap: 2.5rem;
+      margin-top: 3rem;
+    }
+    .client {
+      gap: 2rem;
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+    }
+    .client .projects {
+      grid-column: auto;
+    }
+    .clients .actions {
+      margin-top: 3rem;
     }
     .feature {
       gap: 0;
@@ -554,6 +633,7 @@
       gap: 3rem;
     }
     .open,
+    .clients,
     .about {
       padding-block: 4.5rem;
     }
@@ -567,10 +647,20 @@
     }
   }
   @media (max-width: 40rem) {
-    .masthead nav {
+    .masthead {
+      justify-content: space-between;
+    }
+    .masthead nav a:not(:last-child) {
       display: none;
     }
+    .masthead nav a {
+      padding: 0.4rem 1rem;
+      border-radius: 0.4rem;
+      background: var(--color-iron);
+      color: #fff;
+    }
     .pair,
+    .client .projects,
     .upcoming {
       grid-template-columns: minmax(0, 1fr);
     }
