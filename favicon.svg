@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56" role="img" aria-label="Nuts and Bolts">
+  <linearGradient id="rust" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="56" y2="0">
+    <stop stop-color="#f94008"/>
+    <stop offset="1" stop-color="#ff8800"/>
+  </linearGradient>
+  <path fill="url(#rust)" d="M7 0h42a7 7 0 0 1 7 7v42a7 7 0 0 1 -7 7h-42a7 7 0 0 1 -7 -7v-42a7 7 0 0 1 7 -7zM20 14.144L12 28L20 41.856L36 41.856L44 28L36 14.144z"/>
+</svg>
