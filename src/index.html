@@ -1,146 +1,466 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Nuts And Bolts</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuts and Bolts: apps, games and developer tools in Rust</title>
+    <meta
+      name="description"
+      content="Nuts and Bolts is Manuel Mauro's software studio. It makes apps, games and developer tools in Rust, for itself and for clients, and maintains algonaut, the Rust SDK for Algorand."
+    />
+    <link rel="canonical" href="https://nutsandbolts.dev/" />
+    <meta name="theme-color" content="#dce1e3" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nutsandbolts.dev/" />
+    <meta property="og:title" content="Nuts and Bolts: Rust that holds" />
+    <meta
+      property="og:description"
+      content="A software studio making apps, games and developer tools in Rust."
+    />
+    <meta property="og:image" content="https://nutsandbolts.dev/assets/images/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A rusty hex nut on a steel bolt, beside the words Rust that holds" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico" />
+    <link
+      rel="preload"
+      href="./assets/fonts/barlow-semi-condensed-latin-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link href="./css/styles.css" rel="stylesheet" />
+    <script src="./js/nut.js" defer></script>
   </head>
   <body>
-    <div class="bg-white">
-      <header class="absolute inset-x-0 top-0 z-50">
-        <nav
-          class="flex items-center justify-between p-6 lg:px-8"
-          aria-label="Global"
-        >
-          <div class="flex lg:flex-1">
-            <a href="#" class="-m-1.5 p-1.5">
-              <span class="sr-only">Nuts And Bolts</span>
-              <img
-                class="h-12 w-auto lg:h-16"
-                src="./assets/images/nuts-and-bolts-logo.svg"
-                alt=""
-              />
-            </a>
-          </div>
-          <div class="hidden lg:flex lg:flex-1 lg:justify-end"></div>
-        </nav>
-      </header>
+    <a class="skip" href="#main">Skip to content</a>
 
-      <div class="relative isolate px-6 pt-14 lg:px-8">
-        <div
-          class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
-          aria-hidden="true"
-        >
-          <div
-            class="relative left-[calc(50%-11rem)] aspect-1155/678 w-144.5 -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#ff8800ff] to-[#f94008ff] opacity-30 sm:left-[calc(50%-30rem)] sm:w-288.75"
-            style="
-              clip-path: polygon(
-                74.1% 44.1%,
-                100% 61.6%,
-                97.5% 26.9%,
-                85.5% 0.1%,
-                80.7% 2%,
-                72.5% 32.5%,
-                60.2% 62.4%,
-                52.4% 68.1%,
-                47.5% 58.3%,
-                45.2% 34.5%,
-                27.5% 76.7%,
-                0.1% 64.9%,
-                17.9% 100%,
-                27.6% 76.8%,
-                76.1% 97.7%,
-                74.1% 44.1%
-              );
-            "
-          ></div>
+    <header class="masthead wrap">
+      <a href="/" class="logo">
+        <img
+          src="./assets/images/nuts-and-bolts-logo.svg"
+          width="243"
+          height="48"
+          alt="Nuts and Bolts, home"
+        />
+      </a>
+      <nav aria-label="Main">
+        <a href="#work">Games and apps</a>
+        <a href="#clients">For clients</a>
+        <a href="#open-source">Open source</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="nut" aria-hidden="true">
+          <img src="./assets/images/nut.webp" width="1400" height="1500" alt="" />
+          <canvas data-nut></canvas>
         </div>
-        <div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
-          <div class="text-center">
-            <h1
-              class="text-balance text-5xl font-semibold tracking-tight text-gray-900 sm:text-7xl"
-            >
-              Build Fearlessly with
-              <a
-                href="https://www.rust-lang.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:underline"
-              >
-                <span class="text-[#f94008ff]">Rust</span></a
-              >
-            </h1>
-            <p
-              class="mt-8 text-pretty text-lg font-medium text-gray-500 sm:text-xl/8"
-            >
-              We help ambitious teams harness Rust to build faster, safer
-              systems that actually stick. No buzzwords, just real expertise in
-              making software that works exactly as it should. From modernizing
-              critical infrastructure to launching new projects, we bring the
-              deep Rust knowledge you need - minus the typical learning curve
-              headaches.
+        <div class="wrap">
+          <div class="hero-text">
+            <h1>Rust that holds.</h1>
+            <p>
+              Nuts and Bolts is Manuel Mauro’s software studio. We make apps,
+              games and developer tools, and we build them in Rust.
             </p>
-            <div class="mt-10 flex items-center justify-center gap-x-6">
-              <a
-                href="https://www.linkedin.com/company/nuts-and-bolts-dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md hover:bg-gray-50 hover:text-gray-900 transition-colors duration-200"
-              >
-                <img
-                  src="./assets/icons/in-mark.png"
-                  alt="GitHub"
-                  class="w-5 h-5"
-                />
-                LinkedIn
-              </a>
-              <a
-                href="https://github.com/orgs/nuts-and-bolts-dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md hover:bg-gray-50 hover:text-gray-900 transition-colors duration-200"
-              >
-                <img
-                  src="./assets/icons/github-mark.svg"
-                  alt="GitHub"
-                  class="w-5 h-5"
-                />
-                GitHub
-              </a>
+            <div class="actions">
+              <a class="button" href="#work">See the work</a>
+              <a class="link" href="#clients">Work with us</a>
             </div>
           </div>
         </div>
-        <div
-          class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]"
-          aria-hidden="true"
-        >
-          <div
-            class="relative left-[calc(50%+3rem)] aspect-1155/678 w-144.5 -translate-x-1/2 bg-linear-to-tr from-[#f94008ff] to-[#ff8800ff] opacity-30 sm:left-[calc(50%+36rem)] sm:w-288.75"
-            style="
-              clip-path: polygon(
-                74.1% 44.1%,
-                100% 61.6%,
-                97.5% 26.9%,
-                85.5% 0.1%,
-                80.7% 2%,
-                72.5% 32.5%,
-                60.2% 62.4%,
-                52.4% 68.1%,
-                47.5% 58.3%,
-                45.2% 34.5%,
-                27.5% 76.7%,
-                0.1% 64.9%,
-                17.9% 100%,
-                27.6% 76.8%,
-                76.1% 97.7%,
-                74.1% 44.1%
-              );
-            "
-          ></div>
+      </section>
+
+      <section id="work" class="work wrap" aria-labelledby="work-title">
+        <h2 id="work-title">What we’re making</h2>
+
+        <article class="feature nback">
+          <div class="feature-text">
+            <h3>Dual N-Back</h3>
+            <p>
+              A working-memory trainer. Each round shows a tile and speaks a
+              letter; you press a button when one repeats from a few rounds
+              ago. The better you do, the further back you have to remember.
+            </p>
+            <p>
+              Your games stay on your device: no accounts, no ads, no
+              analytics.
+            </p>
+            <p>
+              <strong>We’re looking for Android testers before it comes out.</strong>
+              Tell us the Google account you use on your phone, and we’ll send
+              you a link. The test runs for two weeks. iPhone comes later.
+            </p>
+            <div class="actions">
+              <a
+                class="button"
+                href="mailto:hello@nutsandbolts.dev?subject=Testing%20Dual%20N-Back&amp;body=I%E2%80%99d%20like%20to%20help%20test%20Dual%20N-Back.%0A%0AMy%20Google%20account%3A%20"
+                >Help test it</a
+              >
+              <a class="link" href="./nback/privacy.html" target="_blank" rel="noopener">Privacy policy</a>
+            </div>
+          </div>
+          <div class="phones">
+            <img
+              src="./assets/images/work/nback-menu.webp"
+              width="540"
+              height="960"
+              loading="lazy"
+              alt="Dual N-Back’s menu, with the level set to 3-back and four cues to train"
+            />
+            <img
+              src="./assets/images/work/nback-game.webp"
+              width="540"
+              height="960"
+              loading="lazy"
+              alt="A game in progress: a red pentagon on a tilted three-by-three grid"
+            />
+            <img
+              src="./assets/images/work/nback-progress.webp"
+              width="540"
+              height="960"
+              loading="lazy"
+              alt="The progress screen, charting level and score over the last 50 games"
+            />
+          </div>
+        </article>
+
+        <article class="feature inkling">
+          <div class="feature-text">
+            <h3>Inkling</h3>
+            <p>
+              Name the ink, not the word. A card says “green” in red ink, and
+              the answer is red. Reading gets in the way, and each card waits a
+              little less than the one before.
+            </p>
+            <p>
+              It’s a two-minute warm-up, once a day: a page of a notebook to
+              fill. No streaks, no accounts, no ads, no analytics.
+            </p>
+            <p>
+              <strong>We’re looking for Android testers for this one too.</strong>
+              Tell us the Google account you use on your phone, and we’ll send
+              you a link. The test runs for two weeks, and one email is enough
+              for both games.
+            </p>
+            <div class="actions">
+              <a
+                class="button"
+                href="mailto:hello@nutsandbolts.dev?subject=Testing%20Inkling&amp;body=I%E2%80%99d%20like%20to%20help%20test%20Inkling.%0A%0AMy%20Google%20account%3A%20"
+                >Help test it</a
+              >
+              <a class="link" href="./inkling/privacy.html" target="_blank" rel="noopener">Privacy policy</a>
+            </div>
+          </div>
+          <div class="deck">
+            <img
+              class="page"
+              src="./assets/images/work/inkling-notebook.webp"
+              width="600"
+              height="1299"
+              loading="lazy"
+              alt="Inkling’s notebook: a calendar with an ink blot on each day played, above a chart of speed"
+            />
+            <img
+              class="card"
+              src="./assets/images/work/inkling-green.webp"
+              width="760"
+              height="525"
+              loading="lazy"
+              alt="A card with the word “green” written in red ink"
+            />
+            <img
+              class="card"
+              src="./assets/images/work/inkling-blue.webp"
+              width="760"
+              height="525"
+              loading="lazy"
+              alt="A card of lined paper with the word “blue” written in yellow ink"
+            />
+            <img
+              class="card"
+              src="./assets/images/work/inkling-triangle.webp"
+              width="760"
+              height="525"
+              loading="lazy"
+              alt="A card of lined paper with a blue triangle"
+            />
+          </div>
+        </article>
+
+        <div class="upcoming">
+          <article>
+            <img
+              src="./assets/images/work/bone-drummer.webp"
+              width="462"
+              height="1000"
+              loading="lazy"
+              alt="A bat, a skeleton and a slime in a torchlit crypt, above eight numbered stones where cards are placed"
+            />
+            <div>
+              <h3>Bone Drummer</h3>
+              <p>
+                Our rhythm deckbuilder, remade for phones and desktop. You
+                still compose a drum part around the enemies’ attacks and play
+                it in time, now with more enemies and a map to find a way
+                through.
+              </p>
+              <p class="status">In development</p>
+            </div>
+          </article>
+          <article>
+            <img
+              src="./assets/images/work/holdfast.webp"
+              width="560"
+              height="1212"
+              loading="lazy"
+              alt="Two parties of four hero cards facing each other on a black table, with a hand of cards below"
+            />
+            <div>
+              <h3>Holdfast</h3>
+              <p>
+                A card game for two. Each side has four heroes, and the first
+                to bring down two wins. Play against a bot offline, or a
+                friend on the same network.
+              </p>
+              <p class="status">In development</p>
+            </div>
+          </article>
         </div>
+
+        <div class="pair">
+          <article class="crypt">
+            <a href="https://nutsandbolts.dev/bone-drummer-prototype/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img
+                src="./assets/images/work/bone-drummer-prototype.webp"
+                width="1600"
+                height="900"
+                loading="lazy"
+                alt=""
+              />
+            </a>
+            <h3>Bone Drummer: Prototype</h3>
+            <p>
+              Where Bone Drummer began, and you can play it now. Write each
+              measure around the notes your enemies will play, then perform it
+              in time. Every room is faster than the last.
+            </p>
+            <p class="links">
+              <a class="link" href="https://nutsandbolts.dev/bone-drummer-prototype/" target="_blank" rel="noopener">Play it in your browser</a>
+              <a class="link" href="https://github.com/nuts-and-bolts-dev/bone-drummer-prototype" target="_blank" rel="noopener">Source</a>
+            </p>
+          </article>
+
+          <article class="holo">
+            <a href="https://nutsandbolts.dev/holo-cards/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img
+                src="./assets/images/work/holo-cards.webp"
+                width="589"
+                height="580"
+                loading="lazy"
+                alt=""
+              />
+            </a>
+            <h3>Holo Cards</h3>
+            <p>
+              Holographic trading cards for Bevy games. One shader draws the
+              foil, and it moves with the angle you see the card from, as it
+              does on a real one.
+            </p>
+            <p class="links">
+              <a class="link" href="https://nutsandbolts.dev/holo-cards/" target="_blank" rel="noopener">Tilt a card</a>
+              <a class="link" href="https://github.com/nuts-and-bolts-dev/holo-cards" target="_blank" rel="noopener">Source</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="clients" class="clients" aria-labelledby="clients-title">
+        <div class="wrap">
+          <div class="intro">
+            <h2 id="clients-title">We build for clients, too</h2>
+            <p class="lead">
+              We take on contracts and projects in Rust, from the inside of a
+              blockchain to an app on a phone.
+            </p>
+          </div>
+
+          <div class="services">
+            <article>
+              <h3>Protocols</h3>
+              <p>
+                Blockchain nodes, runtimes and virtual machines, and the work
+                upstream that they depend on.
+              </p>
+            </article>
+            <article>
+              <h3>SDKs and tools</h3>
+              <p>
+                Libraries and command-line tools that other developers enjoy
+                using, with the tests and documentation they need.
+              </p>
+            </article>
+            <article>
+              <h3>Apps and games</h3>
+              <p>
+                One codebase for Android, iOS, desktop and the web, as in the
+                games above.
+              </p>
+            </article>
+          </div>
+
+          <div class="client">
+            <div>
+              <h3>Moonsong Labs</h3>
+              <p>Our client from May 2024 to September 2026.</p>
+            </div>
+            <div class="projects">
+              <article>
+                <h3>Moonbeam</h3>
+                <p>
+                  An Ethereum-compatible blockchain on Polkadot, which we
+                  helped maintain. We brought new Ethereum standards to it,
+                  such as EIP-7702, and took it through three major releases
+                  of the Polkadot SDK.
+                </p>
+                <p class="links">
+                  <a class="link" href="https://github.com/moonbeam-foundation/moonbeam/pulls?q=is%3Apr+is%3Amerged+author%3Amanuelmauro" target="_blank" rel="noopener">70 pull requests merged</a>
+                </p>
+              </article>
+              <article>
+                <h3>ZK Stack</h3>
+                <p>
+                  Matter Labs’ framework for ZKsync chains. We redesigned the
+                  commands of zkstack, the tool that creates and runs them,
+                  and extended its tests.
+                </p>
+                <p class="links">
+                  <a class="link" href="https://github.com/matter-labs/zksync-era/pulls?q=is%3Apr+is%3Amerged+author%3Amanuelmauro" target="_blank" rel="noopener">25 pull requests merged</a>
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="button" href="mailto:hello@nutsandbolts.dev?subject=A%20project%20in%20Rust">Tell us about your project</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="open-source" class="open" aria-labelledby="open-title">
+        <div class="wrap">
+          <h2 id="open-title">Open source</h2>
+
+          <article class="algonaut">
+            <div>
+              <h3>algonaut</h3>
+              <p>
+                The Rust SDK for the Algorand blockchain, maintained since
+                2021. It generates typed contract clients at compile time, and
+                lets you simulate a group of transactions before you sign it.
+              </p>
+              <p>
+                Every change runs against a live node, through the same
+                acceptance suite as Algorand’s Python, Java, Go and JavaScript
+                SDKs. It has been downloaded more than 20,000 times.
+              </p>
+              <p>
+                In 2026 it was awarded 128,000 ALGO, a grant for work already
+                done, by a
+                <a class="link" href="https://xgov.algorand.co/proposal/3685107518" target="_blank" rel="noopener">vote of Algorand’s governance</a>.
+              </p>
+              <p class="links">
+                <a class="link" href="https://github.com/nuts-and-bolts-dev/algonaut" target="_blank" rel="noopener">GitHub</a>
+                <a class="link" href="https://docs.rs/algonaut" target="_blank" rel="noopener">Documentation</a>
+              </p>
+            </div>
+            <pre tabindex="0" aria-label="Example: calling a contract with algonaut"><code><i>// a typed client, generated from the contract’s spec</i>
+algonaut::<b>contract!</b>("contracts/vault.arc56.json");
+
+let store = vault
+    .store(Pair { first: 2, second: 3 })
+    .build(&amp;params);
+let group = AtomicGroupBuilder::new()
+    .add_method_call(store)
+    .build()?;
+
+<i>// try it first, then sign and send the same group</i>
+group.simulate(&amp;algod).await?;
+let outcome = group.sign().await?
+    .execute(&amp;algod).await?;</code></pre>
+          </article>
+
+          <ul class="tools">
+            <li>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/ui-kits" target="_blank" rel="noopener">ui-kits</a></h3>
+              <p>
+                Interfaces for Bevy games, in neon, pastel, or black and white.
+                All share one core, for touch, mouse, keyboard and screen
+                readers.
+              </p>
+              <code>neon_ui, pastel_ui, mono_ui</code>
+            </li>
+            <li>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/avm-rs" target="_blank" rel="noopener">avm-rs</a></h3>
+              <p>
+                The Algorand Virtual Machine in Rust. Assemble a smart
+                contract, run it, and step through its stack.
+              </p>
+              <code>cargo install avm-rs</code>
+            </li>
+            <li>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/arkouda" target="_blank" rel="noopener">arkouda</a></h3>
+              <p>
+                Keeps a project’s decisions and requirements where coding
+                agents will check them before they change anything.
+              </p>
+              <code>cargo install arkouda</code>
+            </li>
+            <li>
+              <h3><a href="https://github.com/nuts-and-bolts-dev/skilo" target="_blank" rel="noopener">skilo</a></h3>
+              <p>
+                Creates, installs and checks Agent Skills from the command
+                line.
+              </p>
+              <code>cargo install skilo</code>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about wrap" aria-labelledby="about-title">
+        <h2 id="about-title">Who’s behind it</h2>
+        <div>
+          <p class="lead">
+            Manuel Mauro runs the studio, and has been writing Rust since
+            2019.
+          </p>
+          <p>
+            Before the studio, Manuel worked at Algorand Labs on a platform for
+            tokenized government securities, which the Bank of Italy
+            <a href="https://www.bancaditalia.it/media/notizia/fintech-milano-hub-call-for-proposals-2022-list-of-selected-projects/" target="_blank" rel="noopener">chose for its Milano Hub program</a>.
+            Manuel also has a PhD in Computer Science, on the theory of games
+            and markets.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="contact">
+      <div class="wrap">
+        <h2>Say hello</h2>
+        <p>
+          Write about a game, a bug, or something you’d like built in Rust.
+        </p>
+        <a class="email" href="mailto:hello@nutsandbolts.dev">hello@nutsandbolts.dev</a>
+        <p class="links">
+          <a href="https://github.com/nuts-and-bolts-dev" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/company/nuts-and-bolts-dev" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
       </div>
-    </div>
+    </footer>
   </body>
 </html>
