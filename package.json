@@ -1,16 +1,15 @@
 {
-  "devDependencies": {
-    "@tailwindcss/forms": "^0.5.10",
-    "@tailwindcss/typography": "^0.5.16",
-    "autoprefixer": "^10.4.21",
-    "concurrently": "^9.1.2",
-    "live-server": "^1.2.2",
-    "postcss": "^8.5.3",
-    "tailwindcss": "^4.1.6"
-  },
+  "private": true,
   "scripts": {
-    "build": "npx @tailwindcss/cli -i ./src/css/input.css -o ./src/css/styles.css --minify",
-    "watch": "npx @tailwindcss/cli -i ./src/css/input.css -o ./src/css/styles.css --watch",
-    "dev": "concurrently \"npm run watch\" \"live-server src\""
+    "build": "tailwindcss -i ./src/css/input.css -o ./src/css/styles.css --minify",
+    "watch": "tailwindcss -i ./src/css/input.css -o ./src/css/styles.css --watch=always",
+    "serve": "vite src --port 8080",
+    "dev": "npm run build && concurrently --kill-others npm:watch npm:serve"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
   }
 }
